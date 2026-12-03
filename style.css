@@ -1,0 +1,37 @@
+:root{--bg:#fff;--fg:#000;--card:#fff;--soft:#f5f5f5;--line:#e4e4e4;--mut:#767676;color-scheme:light;
+ padding-top:env(safe-area-inset-top,0);}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 'Tajawal','Segoe UI',Tahoma,Arial,sans-serif;padding-bottom:84px}
+header{background:#000;color:#fff;padding:16px 14px 12px;text-align:center;position:sticky;top:0;z-index:5}
+header b{font:700 28px 'Playfair Display',Georgia,serif;letter-spacing:5px;color:#fff}
+header small{display:block;color:#bdbdbd;font-size:12px;letter-spacing:1px;margin-top:2px}
+main{padding:14px;max-width:680px;margin:auto}
+input,select,textarea,button{font:inherit;width:100%;margin:4px 0;padding:12px 14px;border-radius:2px;border:1px solid #cfcfcf;background:#fff;color:#000}
+input:focus,select:focus,textarea:focus{outline:0;border-color:#000}
+label{color:var(--mut);font-size:14px}
+button{border:1px solid #000;font-weight:700;cursor:pointer;background:#000;color:#fff;letter-spacing:.3px}
+button:active{opacity:.8}
+button.s{background:#fff;color:#000;border:1px solid #000}
+button.d{background:#fff;color:#c00;border:1px solid #c00}
+h3{display:flex;align-items:center;gap:10px;font:700 19px 'Tajawal',sans-serif;color:#000;margin:26px 0 12px;letter-spacing:.5px}
+h3::after{content:"";flex:1;height:1px;background:#000}
+.g{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:10px;margin:8px 0}
+.g .c{margin:0}
+.c img,.im{width:100%;height:130px;object-fit:cover;border-radius:2px;background:var(--soft);display:block;margin-bottom:6px}
+.t{cursor:pointer;text-align:center;border:0;padding:0;background:none}
+.t img,.t .im{width:84px;height:84px;border-radius:50%;margin:0 auto 8px;border:1px solid #000;padding:2px;background:#fff}
+.t b{font-size:14px}
+.r{display:flex;gap:8px;align-items:center}.r>*{flex:1}.r .x{flex:0 0 auto;width:auto}
+.p{color:#000;font-weight:700}.o{text-decoration:line-through;color:var(--mut);font-size:13px}
+.badge{background:#000;color:#fff;border-radius:2px;padding:1px 8px;font-size:12px;font-weight:700;display:inline-block}
+.badge.c0{background:#fff;color:#000;border:1px solid #000}
+.hero2{margin:2px 0 14px;padding:26px 16px;border-radius:0;text-align:center;background:#000;color:#fff}
+.hero2 b{display:block;font:700 22px 'Tajawal',sans-serif;letter-spacing:1px}.hero2 span{color:#cfcfcf;font-size:14px}
+.cover{width:100%;height:170px;object-fit:cover;border-radius:2px;margin:10px 0;display:block}
+.btn{display:block;text-align:center;text-decoration:none;background:#000;color:#fff;font-weight:700;padding:15px;border-radius:2px;margin:10px 0;font-size:17px;border:1px solid #000}
+nav{position:fixed;bottom:0;inset-inline:0;display:flex;background:#fff;border-top:1px solid #000;padding-bottom:env(safe-area-inset-bottom,0);z-index:5}
+nav button{background:none;color:#767676;border:0;border-radius:0;margin:0;padding:14px 2px;font-size:14px;border-top:3px solid transparent}
+nav button.a{color:#000;border-top:3px solid #000}
+#tt{position:fixed;bottom:90px;inset-inline:16px;background:#000;color:#fff;padding:12px;border-radius:2px;text-align:center;z-index:99;font-weight:700}
+pre{white-space:pre-wrap;font:inherit;font-size:13px}
